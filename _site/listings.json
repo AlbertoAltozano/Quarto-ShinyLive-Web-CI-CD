@@ -1,0 +1,32 @@
+[
+  {
+    "listing": "/index.html",
+    "items": [
+      "/StatisticalSimulators/ANOVA/index.html",
+      "/StatisticalSimulators/template/index.html"
+    ]
+  },
+  {
+    "listing": "/categories/estadistica-inferencial.html",
+    "items": [
+      "/StatisticalSimulators/ANOVA/index.html",
+      "/StatisticalSimulators/template/index.html"
+    ]
+  },
+  {
+    "listing": "/categories/econometria.html",
+    "items": []
+  },
+  {
+    "listing": "/categories/distribuciones.html",
+    "items": []
+  },
+  {
+    "listing": "/categories/estadistica-descriptiva.html",
+    "items": []
+  },
+  {
+    "listing": "/categories/investigacion-operativa.html",
+    "items": []
+  }
+]

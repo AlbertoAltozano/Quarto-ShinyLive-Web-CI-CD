@@ -1,0 +1,12 @@
+.Rproj.user
+.Rhistory
+.RData
+.httr-oauth
+.DS_Store
+.quarto
+renv/library/
+_extensions
+*.Rproj
+
+/.quarto/
+**/*.quarto_ipynb
